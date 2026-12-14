@@ -29,7 +29,6 @@ public class UpdateActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_update);
-        getSupportActionBar().setTitle(R.string.title_update);
 
         dbHelper = new DataHelper(this);
         months = getResources().getStringArray(R.array.months);

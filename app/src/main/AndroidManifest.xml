@@ -24,19 +24,23 @@
         <activity
             android:name=".HistoryActivity"
             android:exported="false"
+            android:label="@string/title_history"
             android:parentActivityName=".MainActivity" />
         <activity
             android:name=".DetailActivity"
             android:exported="false"
+            android:label="@string/title_detail"
             android:parentActivityName=".HistoryActivity" />
         <activity
             android:name=".UpdateActivity"
             android:exported="false"
+            android:label="@string/title_update"
             android:parentActivityName=".HistoryActivity"
             android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".AboutActivity"
             android:exported="false"
+            android:label="@string/title_about"
             android:parentActivityName=".MainActivity" />
     </application>
 

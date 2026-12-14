@@ -26,7 +26,6 @@ public class DetailActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_detail);
-        getSupportActionBar().setTitle(R.string.title_detail);
 
         dbHelper = new DataHelper(this);
         textViewMonth = findViewById(R.id.textViewMonth);

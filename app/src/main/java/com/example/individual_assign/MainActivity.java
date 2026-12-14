@@ -36,7 +36,6 @@ public class MainActivity extends AppCompatActivity {
         AppCompatDelegate.setDefaultNightMode(AppCompatDelegate.MODE_NIGHT_NO);
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
-        getSupportActionBar().setTitle(R.string.app_name);
 
         dbHelper = new DataHelper(this);
         months = getResources().getStringArray(R.array.months);
