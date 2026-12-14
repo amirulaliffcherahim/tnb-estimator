@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#17548C</color>
+    <color name="primary_dark">#0F3C66</color>
+    <color name="accent">#F2A100</color>
+    <color name="background">#F7F8FA</color>
+    <color name="text_dark">#1B1F24</color>
+    <color name="text_grey">#5A6570</color>
+    <color name="box_fill">#EDF1F5</color>
+    <color name="box_stroke">#C7D2DD</color>
+    <color name="link">#17548C</color>
+    <color name="danger">#B3261E</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

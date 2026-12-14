@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TNB Estimator</string>
+    <string name="title_history">Saved Bills</string>
+    <string name="title_detail">Bill Detail</string>
+    <string name="title_update">Update Bill</string>
+    <string name="title_about">About</string>
+    <string name="menu_about">About</string>
+
+    <string name="notice" formatted="false">Enter units between 1 and 1000 kWh, pick a rebate from 0% to 5%, then tap Calculate. Tap Save Bill to keep the record.</string>
+    <string name="notice_edit">Change the month, units or rebate, then tap Update Bill. Units must stay between 1 and 1000 kWh.</string>
+    <string name="label_month">Month</string>
+    <string name="label_unit">Electricity units used (kWh)</string>
+    <string name="label_unit_hint">1 - 1000</string>
+    <string name="label_rebate">Rebate:</string>
+    <string name="label_rebate_field" formatted="false">Rebate percentage (0% - 5%)</string>
+    <string name="label_result">Result</string>
+    <string name="label_total">Total charges:</string>
+    <string name="label_final">Final cost after rebate:</string>
+
+    <string name="action_calculate">Calculate</string>
+    <string name="action_save">Save Bill</string>
+    <string name="action_history">View Saved Bills</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_back">Back</string>
+    <string name="action_update">Update Bill</string>
+    <string name="action_home">Back to Home</string>
+
+    <string name="error_unit_empty">Please enter the electricity units used</string>
+    <string name="error_unit_invalid">Units must be a number</string>
+    <string name="error_unit_range">Units must be between 1 and 1000 kWh</string>
+    <string name="message_saved">Bill saved successfully</string>
+    <string name="message_updated">Bill updated successfully</string>
+    <string name="message_deleted">Bill deleted</string>
+    <string name="message_missing">Bill record not found</string>
+    <string name="message_no_browser">No application can open this link</string>
+
+    <string name="empty_history">No saved bills yet.\nCalculate a bill, then tap Save Bill.</string>
+
+    <string name="dialog_delete_title">Delete bill</string>
+    <string name="dialog_delete_message">This bill record will be removed permanently. Continue?</string>
+
+    <string-array name="months">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+
+    <string name="about_name">Muhammad Amirul Aliff bin Che Rahim</string>
+    <string name="about_student_id">2024463928</string>
+    <string name="about_course">ICT602 - Mobile Technology and Development (Group NBCS2408A)</string>
+    <string name="about_photo_description">Student photo</string>
+    <string name="about_info_title">Student information</string>
+    <string name="about_copyright">\u00A9 2026 Muhammad Amirul Aliff bin Che Rahim. All rights reserved.</string>
+    <string name="about_website_label">Application website:</string>
+    <string name="github_url">https://github.com/amirulaliffcherahim/tnb-estimator</string>
+    <string name="about_rates_title">Block rates (sen/kWh)</string>
+    <string name="about_rates">First 200 kWh: 21.8\nNext 100 kWh: 33.4\nNext 300 kWh: 51.6\nNext 300 kWh: 54.6</string>
+    <string name="about_instruction_title">How to use this app</string>
+    <string name="about_instructions" formatted="false">1. Choose the billing month.\n2. Key in the electricity units used (1 - 1000 kWh).\n3. Slide the rebate bar to set 0% - 5%.\n4. Tap Calculate to see the total charges and final cost.\n5. Tap Save Bill to store the record in the local database.\n6. Tap View Saved Bills to open the history list.\n7. Tap any row to see the full record, then Edit or Delete it.</string>
+</resources>
